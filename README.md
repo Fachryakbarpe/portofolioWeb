@@ -1,16 +1,22 @@
-# React + Vite
+# Fachry Akbar — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website portfolio pribadi untuk menampilkan proyek, keahlian teknis, dan pengalaman sebagai **Full-Stack Developer**. Dibangun dengan estetika *Deep Teal & Warm Earthy* serta fokus pada pengalaman pengguna yang responsif dan modern.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [https://portofolio-web-kamu.vercel.app](https://portofolio-web-kamu.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Fitur Utama
+* **Dark & Light Mode:** Perubahan tema yang mulus dan tersimpan otomatis di `localStorage`.
+* **Bilingual (ID / EN):** Dukungan dua bahasa (Indonesia & Inggris) menggunakan React Context.
+* **Interaksi UI Modern:** Efek *sliding pill* pada navigasi navbar dan *cursor glow* di seluruh halaman.
+* **Desain Responsif:** Tampilan optimal di desktop, tablet, maupun perangkat mobile.
 
-## React Compiler
+## 🛠️ Tech Stack
+* **Frontend:** React, Vite, Tailwind CSS
+* **Icons & Assets:** React Icons, Devicon
+* **Deployment:** Vercel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Cara Menjalankan di Lokal
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone repository ini:
+   ```bash
+   git clone [https://github.com/Fachryakbarpe/portofolioWeb.git](https://github.com/Fachryakbarpe/portofolioWeb.git)
