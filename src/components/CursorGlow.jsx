@@ -29,7 +29,7 @@ export default function CursorGlow() {
       className="pointer-events-none fixed inset-0 z-30 transition-opacity duration-500"
       style={{
         opacity: visible ? 1 : 0,
-        background: `radial-gradient(600px circle at ${pos.x}px ${pos.y}px, rgba(126, 73, 27, 0.74), transparent 20%)`,
+        background: `radial-gradient(600px circle at ${pos.x}px ${pos.y}px, rgba(213, 129, 56, 0.24), transparent 20%)`,
       }}
     />
   );
