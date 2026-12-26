@@ -62,7 +62,8 @@ const stackData = {
   tools: [
     {
       name: 'AWS',
-      iconUrl: `${DEVICON_BASE}/amazonwebservices/amazonwebservices-plain-wordmark.svg`,
+      iconUrl: `${DEVICON_BASE}/amazonwebservices/amazonwebservices-original-wordmark.svg`,
+      invertDark: true,
     },
     {
       name: 'Docker',
@@ -101,7 +102,7 @@ export default function TechStack() {
   return (
     <section
       id="tech-stack"
-      className="mx-auto max-w-6xl scroll-mt-20 px-6 py-20"
+      className="mx-auto max-w-6xl scroll-mt-20 px-6 py-12"
     >
       <div>
         <h2 className="text-3xl font-bold tracking-tight text-teal-deep dark:text-cream">

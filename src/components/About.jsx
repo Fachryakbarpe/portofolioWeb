@@ -8,7 +8,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="mx-auto max-w-6xl scroll-mt-20 px-6 py-20"
+      className="mx-auto max-w-6xl scroll-mt-20 px-6 py-12"
     >
       <div className="max-w-3xl">
         <h2 className="text-3xl font-bold tracking-tight text-teal-deep dark:text-cream">

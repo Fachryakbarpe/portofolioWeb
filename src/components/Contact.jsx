@@ -9,17 +9,17 @@ export default function Contact() {
   const socialLinks = [
     {
       label: 'Email',
-      href: 'mailto:emailkamu@example.com',
+      href: 'mailto:fachryakbarpe@gmail.com',
       icon: LuMail,
     },
     {
       label: 'LinkedIn',
-      href: 'https://linkedin.com/',
+      href: 'https://www.linkedin.com/in/fachryedies/',
       icon: LuLinkedin,
     },
     {
       label: 'GitHub',
-      href: 'https://github.com/',
+      href: 'https://github.com/Fachryakbarpe',
       icon: LuGithub,
     },
   ];

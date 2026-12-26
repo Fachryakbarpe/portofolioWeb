@@ -9,7 +9,7 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="mx-auto max-w-6xl scroll-mt-20 px-6 py-20"
+      className="mx-auto max-w-6xl scroll-mt-20 px-6 py-12"
     >
       <div>
         <h2 className="text-3xl font-bold tracking-tight text-teal-deep dark:text-cream">

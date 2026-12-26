@@ -171,8 +171,8 @@ export const content = {
           highlight:
             'Relational database schema design, role based access control, and an intuitive user interface tailored for business owners.',
           tech: ['React', 'Express.js', 'Prisma ORM', 'PostgreSQL', 'JWT'],
-          githubUrl: 'https://github.com/',
-          demoUrl: '',
+          githubUrl: 'https://github.com/firdhausranggaa/Mang-Dindin-Bakery.git',
+          demoUrl: 'https://mang-dindin-bakery.vercel.app/',
         },
         {
           id: 'notes-app',
@@ -182,7 +182,7 @@ export const content = {
           highlight:
             'Well structured API development, persistent data storage using PostgreSQL, and application deployment to AWS cloud infrastructure.',
           tech: ['React', 'Node.js', 'PostgreSQL', 'AWS EC2', 'AWS RDS'],
-          githubUrl: 'https://github.com/',
+          githubUrl: 'https://github.com/Fachryakbarpe/notes-app-back-end.git',
           demoUrl: '',
         },
         {
@@ -193,20 +193,9 @@ export const content = {
           highlight:
             'Caching implementation to speed up response times, message queuing for asynchronous tasks, and clean relational data management.',
           tech: ['Node.js', 'Express.js', 'PostgreSQL', 'Redis', 'RabbitMQ'],
-          githubUrl: 'https://github.com/',
+          githubUrl: 'https://github.com/Fachryakbarpe/Openjob-api-v1.git',
           demoUrl: '',
-        },
-        {
-          id: 'yamaha-ecatalog',
-          title: 'Yamaha Motorcycle E-Catalog',
-          description:
-            'A digital web catalog application created to showcase motorcycle products along with their detailed specifications. Built with comprehensive data management features to make updating stock and product details easy through a dedicated panel.',
-          highlight:
-            'Full data management operations (CRUD) integrated with a MySQL database and interactive notifications for a better user experience.',
-          tech: ['PHP', 'MySQL', 'JavaScript', 'SweetAlert2'],
-          githubUrl: 'https://github.com/',
-          demoUrl: '',
-        },
+        }
       ],
     },
     techStack: {
@@ -240,28 +229,28 @@ export const content = {
       ],
       certifications: [
         {
-          title: 'Back End Developer dengan PostgreSQL & AWS',
+          title: 'Belajar Fundamental Back-End dengan Javascript',
           issuer: 'Dicoding Indonesia',
           date: 'December 2026',
-          url: '',
+          url: 'https://www.dicoding.com/certificates/L4PQW29K4PO1',
         },
         {
-          title: 'Openjob API v1 (Back End Application)',
+          title: 'Belajar Fundamental Aplikasi Web dengan React',
           issuer: 'Dicoding Indonesia',
-          date: 'December 2026',
-          url: '',
+          date: 'November 2026',
+          url: 'https://www.dicoding.com/certificates/72ZDM01DQZYW',
         },
         {
-          title: 'Belajar Membuat Aplikasi Web dengan React',
+          title: 'Belajar Dasar Pemrograman Javascript',
           issuer: 'Dicoding Indonesia',
-          date: 'December 2026',
-          url: '',
+          date: 'Oktober 2026',
+          url: 'https://www.dicoding.com/certificates/ERZR7GE5NZYV',
         },
         {
-          title: 'Belajar Dasar Pemrograman JavaScript',
+          title: 'Belajar Dasar Pemrograman Web',
           issuer: 'Dicoding Indonesia',
-          date: 'December 2026',
-          url: '',
+          date: 'September 2026',
+          url: 'https://www.dicoding.com/certificates/07Z6QR1KMZQR',
         },
       ],
     },

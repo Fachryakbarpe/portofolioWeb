@@ -9,7 +9,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="mx-auto max-w-6xl scroll-mt-20 px-6 py-20"
+      className="mx-auto max-w-6xl scroll-mt-20 px-6 py-12"
     >
       <div>
         <h2 className="text-3xl font-bold tracking-tight text-teal-deep dark:text-cream">

@@ -7,13 +7,8 @@ export default function Hero() {
   const hero = content[locale].hero;
 
   return (
-    <section className="mx-auto flex min-h-[calc(100vh-73px)] max-w-6xl flex-col justify-center px-6 py-20">
+    <section className="mx-auto flex min-h-[calc(100vh-73px)] max-w-6xl flex-col justify-center px-6 py-12">
       <div className="max-w-3xl">
-        {/* Status Badge */}
-        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-sand bg-cream-soft px-4 py-1.5 font-mono text-xs font-medium text-teal-deep dark:border-teal-border dark:bg-teal-deep dark:text-sand">
-          <span className="h-2 w-2 rounded-full bg-terracotta" />
-          {hero.badge}
-        </div>
 
         {/* Headline */}
         <h1 className="text-4xl font-bold tracking-tight text-teal-deep sm:text-5xl md:text-6xl dark:text-cream">
