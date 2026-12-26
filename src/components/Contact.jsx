@@ -29,7 +29,7 @@ export default function Contact() {
       id="contact"
       className="border-t border-sand/60 bg-cream-soft/50 dark:border-teal-border/60 dark:bg-teal-deep/40"
     >
-      <div className="mx-auto max-w-6xl px-6 py-20 text-center">
+      <div className="mx-auto max-w-6xl px-6 py-12 text-center">
         <h2 className="text-3xl font-bold tracking-tight text-teal-deep dark:text-cream">
           {contact.title}
         </h2>

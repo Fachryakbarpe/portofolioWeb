@@ -35,8 +35,8 @@ export const content = {
           highlight:
             'Perancangan skema database relasional, manajemen hak akses berbasis peran, dan integrasi antarmuka yang mudah digunakan oleh pemilik usaha.',
           tech: ['React', 'Express.js', 'Prisma ORM', 'PostgreSQL', 'JWT'],
-          githubUrl: 'https://github.com/',
-          demoUrl: '',
+          githubUrl: 'https://github.com/firdhausranggaa/Mang-Dindin-Bakery.git',
+          demoUrl: 'https://mang-dindin-bakery.vercel.app/',
         },
         {
           id: 'notes-app',
@@ -46,7 +46,7 @@ export const content = {
           highlight:
             'Pembangunan API yang terstruktur, penyimpanan data persisten menggunakan PostgreSQL, serta proses deployment aplikasi ke infrastruktur cloud AWS.',
           tech: ['React', 'Node.js', 'PostgreSQL', 'AWS EC2', 'AWS RDS'],
-          githubUrl: 'https://github.com/',
+          githubUrl: 'https://github.com/Fachryakbarpe/notes-app-back-end.git',
           demoUrl: '',
         },
         {
@@ -57,20 +57,9 @@ export const content = {
           highlight:
             'Penerapan caching untuk mempercepat waktu respons, sistem antrean pesan untuk tugas asinkron, serta pengelolaan relasi data yang rapi.',
           tech: ['Node.js', 'Express.js', 'PostgreSQL', 'Redis', 'RabbitMQ'],
-          githubUrl: 'https://github.com/',
+          githubUrl: 'https://github.com/Fachryakbarpe/Openjob-api-v1.git',
           demoUrl: '',
-        },
-        {
-          id: 'yamaha-ecatalog',
-          title: 'E-Catalog Sepeda Motor Yamaha',
-          description:
-            'Aplikasi web katalog digital untuk menampilkan daftar produk sepeda motor beserta informasi detailnya. Dibangun dengan fitur pengelolaan data yang lengkap sehingga memudahkan pembaruan stok maupun spesifikasi produk melalui panel khusus.',
-          highlight:
-            'Operasi pengelolaan data (CRUD) yang terintegrasi dengan database MySQL serta notifikasi interaktif yang meningkatkan kenyamanan pengguna.',
-          tech: ['PHP', 'MySQL', 'JavaScript', 'SweetAlert2'],
-          githubUrl: 'https://github.com/',
-          demoUrl: '',
-        },
+        }
       ],
     },
     techStack: {
@@ -104,28 +93,28 @@ export const content = {
       ],
       certifications: [
         {
-          title: 'Back End Developer dengan PostgreSQL & AWS',
+          title: 'Belajar Fundamental Back-End dengan Javascript',
           issuer: 'Dicoding Indonesia',
           date: 'Desember 2026',
-          url: '',
+          url: 'https://www.dicoding.com/certificates/L4PQW29K4PO1',
         },
         {
-          title: 'Openjob API v1 (Back End Application)',
+          title: 'Belajar Fundamental Aplikasi Web dengan React',
           issuer: 'Dicoding Indonesia',
           date: 'Desember 2026',
-          url: '',
+          url: 'https://www.dicoding.com/certificates/72ZDM01DQZYW',
         },
         {
-          title: 'Belajar Membuat Aplikasi Web dengan React',
+          title: 'Belajar Dasar Pemrograman Javascript',
           issuer: 'Dicoding Indonesia',
           date: 'Desember 2026',
-          url: '',
+          url: 'https://www.dicoding.com/certificates/ERZR7GE5NZYV',
         },
         {
-          title: 'Belajar Dasar Pemrograman JavaScript',
+          title: 'Belajar Dasar Pemrograman Web',
           issuer: 'Dicoding Indonesia',
           date: 'Desember 2026',
-          url: '',
+          url: 'https://www.dicoding.com/certificates/07Z6QR1KMZQR',
         },
       ],
     },
@@ -229,25 +218,25 @@ export const content = {
       ],
       certifications: [
         {
-          title: 'Belajar Fundamental Back-End dengan Javascript',
+          title: 'Learning Back-End Fundamentals with JavaScript',
           issuer: 'Dicoding Indonesia',
           date: 'December 2026',
           url: 'https://www.dicoding.com/certificates/L4PQW29K4PO1',
         },
         {
-          title: 'Belajar Fundamental Aplikasi Web dengan React',
+          title: 'Learning Web Application Fundamentals with React',
           issuer: 'Dicoding Indonesia',
           date: 'November 2026',
           url: 'https://www.dicoding.com/certificates/72ZDM01DQZYW',
         },
         {
-          title: 'Belajar Dasar Pemrograman Javascript',
+          title: 'Learning the Basics of JavaScript Programming',
           issuer: 'Dicoding Indonesia',
           date: 'Oktober 2026',
           url: 'https://www.dicoding.com/certificates/ERZR7GE5NZYV',
         },
         {
-          title: 'Belajar Dasar Pemrograman Web',
+          title: 'Learning the Basics of Web Programming',
           issuer: 'Dicoding Indonesia',
           date: 'September 2026',
           url: 'https://www.dicoding.com/certificates/07Z6QR1KMZQR',
