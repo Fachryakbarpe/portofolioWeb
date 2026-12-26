@@ -75,6 +75,9 @@ export const content = {
       expHeading: 'Pengalaman',
       certHeading: 'Sertifikasi',
       verifyLabel: 'Lihat Kredensial',
+      prevLabel: 'Sebelumnya',
+      nextLabel: 'Berikutnya',
+      pageLabel: 'Halaman',
       items: [
         {
           period: 'Agustus 2026 sampai Januari 2027',
@@ -200,6 +203,9 @@ export const content = {
       expHeading: 'Experience',
       certHeading: 'Certifications',
       verifyLabel: 'View Credential',
+      prevLabel: 'Previous',
+      nextLabel: 'Next',
+      pageLabel: 'Page',
       items: [
         {
           period: 'August 2026 to January 2027',

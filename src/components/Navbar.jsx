@@ -9,6 +9,13 @@ export default function Navbar() {
   const { locale, toggleLocale } = useLocale();
   const [isOpen, setIsOpen] = useState(false);
 
+  // State untuk efek sliding pill
+  const [pillStyle, setPillStyle] = useState({
+    left: 0,
+    width: 0,
+    opacity: 0,
+  });
+
   const nav = content[locale].nav;
 
   const navLinks = [
@@ -17,6 +24,19 @@ export default function Navbar() {
     { href: '#tech-stack', label: nav.techStack },
     { href: '#experience', label: nav.experience },
   ];
+
+  const handleMouseEnter = (e) => {
+    const { offsetLeft, offsetWidth } = e.currentTarget;
+    setPillStyle({
+      left: offsetLeft,
+      width: offsetWidth,
+      opacity: 1,
+    });
+  };
+
+  const handleMouseLeave = () => {
+    setPillStyle((prev) => ({ ...prev, opacity: 0 }));
+  };
 
   return (
     <header className="sticky top-0 z-50 border-b border-sand/60 bg-cream/85 backdrop-blur-md transition-colors duration-300 dark:border-teal-border/60 dark:bg-teal-dark/85">
@@ -29,13 +49,28 @@ export default function Navbar() {
           Fachry<span className="text-terracotta">.</span>
         </a>
 
-        {/* Menu Desktop */}
-        <nav className="hidden items-center gap-8 md:flex">
+        {/* Menu Desktop dengan Sliding Pill */}
+        <nav
+          onMouseLeave={handleMouseLeave}
+          className="relative hidden items-center gap-1 md:flex"
+        >
+          {/* Elemen Pill yang Meluncur */}
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute top-0 bottom-0 rounded-lg bg-sand/45 transition-all duration-300 ease-out dark:bg-teal-deep"
+            style={{
+              left: `${pillStyle.left}px`,
+              width: `${pillStyle.width}px`,
+              opacity: pillStyle.opacity,
+            }}
+          />
+
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-teal-muted transition-colors hover:text-teal-deep dark:text-sand dark:hover:text-cream"
+              onMouseEnter={handleMouseEnter}
+              className="relative z-10 rounded-lg px-4 py-2 text-sm font-medium text-teal-muted transition-colors duration-200 hover:text-teal-deep dark:text-sand dark:hover:text-cream"
             >
               {link.label}
             </a>
