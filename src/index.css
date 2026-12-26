@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Aktifkan class-based dark mode agar sinkron dengan ThemeContext */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  /* Palet warna kustom dari pilihanmu */
+  --color-teal-deep: #1A4C59;
+  --color-teal-dark: #0F2D35;
+  --color-teal-border: #286372;
+  --color-teal-muted: #36636F;
+  
+  --color-terracotta: #C18652;
+  --color-terracotta-hover: #a87141;
+  --color-sand: #E9C5A2;
+  --color-cream: #FFEED9;
+  --color-cream-soft: #FFF8EE;
+
+  /* Font kustom */
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
