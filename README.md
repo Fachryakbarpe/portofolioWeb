@@ -2,7 +2,7 @@
 
 Website portfolio pribadi untuk menampilkan proyek, keahlian teknis, dan pengalaman sebagai **Full-Stack Developer**. Dibangun dengan estetika *Deep Teal & Warm Earthy* serta fokus pada pengalaman pengguna yang responsif dan modern.
 
-🔗 **Live Demo:** [https://portofolio-web-kamu.vercel.app](https://portofolio-web-kamu.vercel.app)
+🔗 **Live Demo:** [portofolio-web-nu-ten.vercel.app](portofolio-web-nu-ten.vercel.app)
 
 ## ✨ Fitur Utama
 * **Dark & Light Mode:** Perubahan tema yang mulus dan tersimpan otomatis di `localStorage`.
@@ -18,5 +18,4 @@ Website portfolio pribadi untuk menampilkan proyek, keahlian teknis, dan pengala
 ## 🚀 Cara Menjalankan di Lokal
 
 1. Clone repository ini:
-   ```bash
    git clone [https://github.com/Fachryakbarpe/portofolioWeb.git](https://github.com/Fachryakbarpe/portofolioWeb.git)
